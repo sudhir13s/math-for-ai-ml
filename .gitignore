@@ -156,3 +156,9 @@ number_systems.png
 
 # Claude Code
 .claude/
+
+# Editor and IDE state: per-developer, never tracked
+*.iml
+.vscode/
+.fleet/
+.vs/
